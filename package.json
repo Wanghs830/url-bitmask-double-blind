@@ -1,0 +1,25 @@
+{
+  "name": "url-bitmask-double-blind",
+  "version": "1.0.0",
+  "description": "Zero-dependency 16-byte URL-safe bitmask packer with CRC-8 integrity, deterministic Mulberry32 dealing, and zero-spoiler double-blind set intersection.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "keywords": [
+    "bitmask",
+    "base64url",
+    "crc8",
+    "double-blind",
+    "mulberry32",
+    "multiplayer",
+    "quiz-engine",
+    "cloudflare-workers"
+  ],
+  "homepage": "https://puritytestgame.com/",
+  "license": "MIT"
+}
